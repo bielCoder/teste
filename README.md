@@ -71,4 +71,4 @@ Acesse:
 
 http://localhost:8000
 
-by: Gabriel Henrique Carvalho de Sousa
+created by: Gabriel Henrique Carvalho de Sousa
